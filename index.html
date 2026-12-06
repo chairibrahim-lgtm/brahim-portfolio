@@ -27,6 +27,8 @@ h2{font-size:32px;margin-bottom:25px;color:#12305a}
 .card{background:white;padding:25px;border-radius:14px;box-shadow:0 5px 20px #00000008}
 .card h3{margin-bottom:12px;color:#164e8a}
 .card p{margin-bottom:10px}
+.tag{display:inline-block;background:#22d3ee;color:#082032;border-radius:20px;padding:2px 12px;font-size:13px;font-weight:bold;margin-bottom:10px}
+.tag.prev{background:#e0edff;color:#164e8a}
 .skills span{display:inline-block;background:#e0edff;padding:8px 14px;border-radius:20px;margin:5px;margin-inline:0 5px}
 .dark{background:#0b1730;color:white}
 .dark h2{color:#22d3ee}
@@ -40,9 +42,10 @@ footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 
 <header>
 <nav>
-<strong>BRAHIM CHAIRI</strong>
+<strong data-i18n="brand">BRAHIM CHAIRI</strong>
 <div>
 <a href="#about" data-i18n="nav_about">About</a>
+<a href="#experience" data-i18n="nav_exp">Experience</a>
 <a href="#skills" data-i18n="nav_skills">Skills</a>
 <a href="#projects" data-i18n="nav_projects">Projects</a>
 <a href="#cv" data-i18n="nav_cv">CV</a>
@@ -58,9 +61,9 @@ footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 
 <div class="hero">
 <div class="container">
-<p data-i18n="hero_tag">DATA ANALYSIS • HR REPORTING • BUSINESS INTELLIGENCE</p>
-<h1>Brahim Chairi</h1>
-<p data-i18n="hero_desc">HR professional and data analyst. I work in personnel administration, training and occupational health statistics at SNTF (Algiers), using Excel, Power BI, Power Query and Python. I am also building a solid foundation in accounting and management control.</p>
+<p data-i18n="hero_tag">ACCOUNTING & FINANCE • DATA ANALYSIS • BUSINESS INTELLIGENCE</p>
+<h1 data-i18n="name">Brahim Chairi</h1>
+<p data-i18n="hero_desc">Accounting professional and data analyst at SNTF (DRF Algiers), working in the Accounting and Finance Department. I come from an HR and administration background and use Excel, Power BI, Power Query and Python to turn data into clear reports.</p>
 
 <a class="btn" href="#projects" data-i18n="btn_projects">Explore My Projects</a>
 <a class="btn btn2" href="#contact" data-i18n="btn_contact">Contact Me</a>
@@ -71,9 +74,42 @@ footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 <div class="container">
 <h2 data-i18n="about_title">About Me</h2>
 <div class="card">
-<p data-i18n="about_1">I have a scientific background: a Bachelor's degree in Fundamental Physics and Master-level studies in Theoretical Physics at USTHB. This shaped my analytical and structured way of working.</p>
-<p data-i18n="about_2">I work in Human Resources at SNTF (Algiers). I manage personnel files, training and apprenticeship, occupational medicine records and medical statistics.</p>
-<p data-i18n="about_3">I am now studying economics and accounting at the University of Algiers 1. My goal is to move towards data analysis, financial reporting and management control, and to contribute to international professional projects.</p>
+<p data-i18n="about_1">I have a scientific background: a Bachelor's degree in Fundamental Physics, followed by three of the four semesters of a Master's in Theoretical Physics at USTHB, which I did not complete. This shaped my analytical and structured way of working.</p>
+<p data-i18n="about_2">I currently work in the Accounting and Finance Department of the Regional Railway Directorate of Algiers (DRF Alger), SNTF. Before that, I worked in HR and administration, in personnel management and occupational medicine records and statistics.</p>
+<p data-i18n="about_3">I am also studying economics and accounting at the University of Algiers 1. My goal is to develop in accounting, financial reporting, data analysis and management control, and to contribute to international professional projects.</p>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="container">
+<h2 data-i18n="exp_title">Professional Experience</h2>
+<div class="cards">
+
+<div class="card">
+<span class="tag" data-i18n="lbl_now">Current position</span>
+<h3 data-i18n="e0_t">Accounting & Finance Department</h3>
+<p data-i18n="exp_drf">Regional Railway Directorate of Algiers (DRF Alger) – SNTF</p>
+</div>
+
+<div class="card">
+<span class="tag prev" data-i18n="lbl_prev">Previous position</span>
+<h3 data-i18n="e1_t">Personnel & Administration Department</h3>
+<p data-i18n="exp_drf">Regional Railway Directorate of Algiers (DRF Alger) – SNTF</p>
+</div>
+
+<div class="card">
+<span class="tag prev" data-i18n="lbl_prev">Previous position</span>
+<h3 data-i18n="e2_t">Medical Department</h3>
+<p data-i18n="e2_o">Human Resources Directorate – SNTF</p>
+</div>
+
+<div class="card">
+<span class="tag prev" data-i18n="lbl_prev">Previous position</span>
+<h3 data-i18n="e3_t">Personnel Section</h3>
+<p data-i18n="e3_o">Main Locomotive Maintenance Base – SNTF</p>
+</div>
+
 </div>
 </div>
 </section>
@@ -83,6 +119,16 @@ footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 <h2 data-i18n="skills_title">Professional Skills</h2>
 
 <div class="cards">
+
+<div class="card">
+<h3 data-i18n="sk_acc">Accounting</h3>
+<div class="skills">
+<span data-i18n="sk_genacc">General Accounting – Intermediate</span>
+<span>PC Compta</span>
+<span>PC Paie</span>
+<span data-i18n="sk_mc">Management Control (learning)</span>
+</div>
+</div>
 
 <div class="card">
 <h3 data-i18n="sk_data">Data & BI</h3>
@@ -102,16 +148,6 @@ footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 <span data-i18n="sk_training">Training & Apprenticeship</span>
 <span data-i18n="sk_health">Occupational Health Statistics</span>
 <span data-i18n="sk_docs">HR Documents & Files</span>
-</div>
-</div>
-
-<div class="card">
-<h3 data-i18n="sk_acc">Accounting</h3>
-<div class="skills">
-<span data-i18n="sk_genacc">General Accounting – Intermediate</span>
-<span>PC Compta</span>
-<span>PC Paie</span>
-<span data-i18n="sk_mc">Management Control (learning)</span>
 </div>
 </div>
 
@@ -208,18 +244,25 @@ footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 <script>
 const T = {
 en: {
-nav_about:"About", nav_skills:"Skills", nav_projects:"Projects", nav_cv:"CV", nav_contact:"Contact",
-hero_tag:"DATA ANALYSIS • HR REPORTING • BUSINESS INTELLIGENCE",
-hero_desc:"HR professional and data analyst. I work in personnel administration, training and occupational health statistics at SNTF (Algiers), using Excel, Power BI, Power Query and Python. I am also building a solid foundation in accounting and management control.",
+brand:"BRAHIM CHAIRI", name:"Brahim Chairi",
+nav_about:"About", nav_exp:"Experience", nav_skills:"Skills", nav_projects:"Projects", nav_cv:"CV", nav_contact:"Contact",
+hero_tag:"ACCOUNTING & FINANCE • DATA ANALYSIS • BUSINESS INTELLIGENCE",
+hero_desc:"Accounting professional and data analyst at SNTF (DRF Algiers), working in the Accounting and Finance Department. I come from an HR and administration background and use Excel, Power BI, Power Query and Python to turn data into clear reports.",
 btn_projects:"Explore My Projects", btn_contact:"Contact Me",
 about_title:"About Me",
-about_1:"I have a scientific background: a Bachelor's degree in Fundamental Physics and Master-level studies in Theoretical Physics at USTHB. This shaped my analytical and structured way of working.",
-about_2:"I work in Human Resources at SNTF (Algiers). I manage personnel files, training and apprenticeship, occupational medicine records and medical statistics.",
-about_3:"I am now studying economics and accounting at the University of Algiers 1. My goal is to move towards data analysis, financial reporting and management control, and to contribute to international professional projects.",
+about_1:"I have a scientific background: a Bachelor's degree in Fundamental Physics, followed by three of the four semesters of a Master's in Theoretical Physics at USTHB, which I did not complete. This shaped my analytical and structured way of working.",
+about_2:"I currently work in the Accounting and Finance Department of the Regional Railway Directorate of Algiers (DRF Alger), SNTF. Before that, I worked in HR and administration, in personnel management and occupational medicine records and statistics.",
+about_3:"I am also studying economics and accounting at the University of Algiers 1. My goal is to develop in accounting, financial reporting, data analysis and management control, and to contribute to international professional projects.",
+exp_title:"Professional Experience", lbl_now:"Current position", lbl_prev:"Previous position",
+exp_drf:"Regional Railway Directorate of Algiers (DRF Alger) – SNTF",
+e0_t:"Accounting & Finance Department",
+e1_t:"Personnel & Administration Department",
+e2_t:"Medical Department", e2_o:"Human Resources Directorate – SNTF",
+e3_t:"Personnel Section", e3_o:"Main Locomotive Maintenance Base – SNTF",
 skills_title:"Professional Skills",
+sk_acc:"Accounting", sk_genacc:"General Accounting – Intermediate", sk_mc:"Management Control (learning)",
 sk_data:"Data & BI", sk_excel:"Excel – Advanced", sk_stats:"Descriptive & Inferential Statistics",
 sk_hr:"HR & Administration", sk_personnel:"Personnel Administration", sk_training:"Training & Apprenticeship", sk_health:"Occupational Health Statistics", sk_docs:"HR Documents & Files",
-sk_acc:"Accounting", sk_genacc:"General Accounting – Intermediate", sk_mc:"Management Control (learning)",
 sk_lang:"Languages", lang_ar:"Arabic – Native", lang_fr:"French – Good", lang_en:"English – Basic",
 proj_title:"Projects & Portfolio",
 p1_t:"Management Control", p1_d:"Contribution to the development of a management-control platform related to medical activities.",
@@ -231,18 +274,25 @@ ct_title:"Let's Connect", ct_intro:"Feel free to contact me for opportunities, c
 ct_wa:"Send me a message", ct_li:"Visit my LinkedIn Profile"
 },
 fr: {
-nav_about:"À propos", nav_skills:"Compétences", nav_projects:"Projets", nav_cv:"CV", nav_contact:"Contact",
-hero_tag:"ANALYSE DE DONNÉES • REPORTING RH • BUSINESS INTELLIGENCE",
-hero_desc:"Gestionnaire RH et analyste de données. Je travaille dans la gestion administrative du personnel, la formation et les statistiques de médecine du travail à la SNTF (Alger), avec Excel, Power BI, Power Query et Python. Je construis aussi une base solide en comptabilité et en contrôle de gestion.",
+brand:"BRAHIM CHAIRI", name:"Brahim Chairi",
+nav_about:"À propos", nav_exp:"Expérience", nav_skills:"Compétences", nav_projects:"Projets", nav_cv:"CV", nav_contact:"Contact",
+hero_tag:"COMPTABILITÉ & FINANCES • ANALYSE DE DONNÉES • BUSINESS INTELLIGENCE",
+hero_desc:"Professionnel de la comptabilité et analyste de données à la SNTF (DRF Alger), au sein du Département Comptabilité et Finances. J'ai un parcours en RH et administration, et j'utilise Excel, Power BI, Power Query et Python pour transformer les données en rapports clairs.",
 btn_projects:"Voir mes projets", btn_contact:"Me contacter",
 about_title:"À propos de moi",
-about_1:"J'ai une formation scientifique : une Licence en Physique fondamentale et des études de niveau Master en Physique théorique à l'USTHB. Cette formation a façonné ma façon de travailler, analytique et structurée.",
-about_2:"Je travaille dans les Ressources Humaines à la SNTF (Alger). Je gère les dossiers du personnel, la formation et l'apprentissage, les dossiers de médecine du travail et les statistiques médicales.",
-about_3:"J'étudie actuellement les sciences économiques et la comptabilité à l'Université d'Alger 1. Mon objectif est d'évoluer vers l'analyse de données, le reporting financier et le contrôle de gestion, et de contribuer à des projets professionnels internationaux.",
+about_1:"J'ai une formation scientifique : une Licence en Physique fondamentale, puis trois des quatre semestres d'un Master en Physique théorique à l'USTHB, que je n'ai pas terminé. Cette formation a façonné ma façon de travailler, analytique et structurée.",
+about_2:"Je travaille actuellement au Département Comptabilité et Finances de la Direction Régionale Ferroviaire d'Alger (DRF Alger), SNTF. Auparavant, j'ai travaillé dans les RH et l'administration, en gestion du personnel ainsi que sur les dossiers et statistiques de médecine du travail.",
+about_3:"J'étudie également les sciences économiques et la comptabilité à l'Université d'Alger 1. Mon objectif est d'évoluer en comptabilité, reporting financier, analyse de données et contrôle de gestion, et de contribuer à des projets professionnels internationaux.",
+exp_title:"Expérience professionnelle", lbl_now:"Poste actuel", lbl_prev:"Poste précédent",
+exp_drf:"Direction Régionale Ferroviaire d'Alger (DRF Alger) – SNTF",
+e0_t:"Département Comptabilité et Finances",
+e1_t:"Département du Personnel et de l'Administration",
+e2_t:"Département médical", e2_o:"Direction des Ressources Humaines – SNTF",
+e3_t:"Section du personnel", e3_o:"Base principale de maintenance des locomotives – SNTF",
 skills_title:"Compétences professionnelles",
+sk_acc:"Comptabilité", sk_genacc:"Comptabilité générale – Intermédiaire", sk_mc:"Contrôle de gestion (en apprentissage)",
 sk_data:"Données & BI", sk_excel:"Excel – Avancé", sk_stats:"Statistiques descriptives et inférentielles",
 sk_hr:"RH & Administration", sk_personnel:"Gestion administrative du personnel", sk_training:"Formation & Apprentissage", sk_health:"Statistiques de médecine du travail", sk_docs:"Documents et dossiers RH",
-sk_acc:"Comptabilité", sk_genacc:"Comptabilité générale – Intermédiaire", sk_mc:"Contrôle de gestion (en apprentissage)",
 sk_lang:"Langues", lang_ar:"Arabe – Langue maternelle", lang_fr:"Français – Bon", lang_en:"Anglais – Basique",
 proj_title:"Projets & Portfolio",
 p1_t:"Contrôle de gestion", p1_d:"Contribution au développement d'une plateforme de contrôle de gestion liée aux activités médicales.",
@@ -254,18 +304,25 @@ ct_title:"Restons en contact", ct_intro:"N'hésitez pas à me contacter pour des
 ct_wa:"Envoyez-moi un message", ct_li:"Voir mon profil LinkedIn"
 },
 ar: {
-nav_about:"نبذة عني", nav_skills:"المهارات", nav_projects:"المشاريع", nav_cv:"السيرة الذاتية", nav_contact:"تواصل",
-hero_tag:"تحليل البيانات • تقارير الموارد البشرية • ذكاء الأعمال",
-hero_desc:"مختص في الموارد البشرية ومحلل بيانات. عملت في تسيير شؤون المستخدمين والتكوين والإحصاءات الطبية في SNTF بالجزائر العاصمة، باستعمال Excel وPower BI وPower Query وPython. كما أبني أساساً متيناً في المحاسبة ومراقبة التسيير.",
+brand:"شعيري ابراهيم", name:"شعيري ابراهيم",
+nav_about:"نبذة عني", nav_exp:"الخبرة", nav_skills:"المهارات", nav_projects:"المشاريع", nav_cv:"السيرة الذاتية", nav_contact:"تواصل",
+hero_tag:"المحاسبة والمالية • تحليل البيانات • ذكاء الأعمال",
+hero_desc:"مختص في المحاسبة ومحلل بيانات في SNTF (المديرية الجهوية للنقل بالسكك الحديدية - الجزائر)، أعمل بدائرة المحاسبة والمالية. خلفيتي في الموارد البشرية والإدارة، وأستعمل Excel وPower BI وPower Query وPython لتحويل البيانات إلى تقارير واضحة.",
 btn_projects:"اكتشف مشاريعي", btn_contact:"تواصل معي",
 about_title:"نبذة عني",
-about_1:"لدي خلفية علمية: ليسانس في الفيزياء الأساسية ودراسات على مستوى الماستر في الفيزياء النظرية بجامعة USTHB. وقد صقلت هذه الخلفية أسلوبي التحليلي والمنظم في العمل.",
-about_2:"أعمل في الموارد البشرية بـ SNTF (الجزائر العاصمة)، حيث سيّرت ملفات المستخدمين والتكوين والتمهين وملفات طب العمل والإحصاءات الطبية.",
-about_3:"أدرس حالياً العلوم الاقتصادية والمحاسبة بجامعة الجزائر 1. هدفي التوجه نحو تحليل البيانات والتقارير المالية ومراقبة التسيير، والمساهمة في مشاريع مهنية دولية.",
+about_1:"لدي خلفية علمية: ليسانس في الفيزياء الأساسية، ثم دراسة ثلاثة سداسيات من أصل أربعة في ماستر الفيزياء النظرية بجامعة USTHB دون إتمام الدراسة. وقد صقلت هذه الخلفية أسلوبي التحليلي والمنظم في العمل.",
+about_2:"أعمل حالياً بدائرة المحاسبة والمالية بالمديرية الجهوية للنقل بالسكك الحديدية لمنطقة الجزائر (DRF Alger) التابعة لـ SNTF. وقبل ذلك عملت في الموارد البشرية والإدارة، في تسيير المستخدمين وملفات وإحصاءات طب العمل.",
+about_3:"أدرس أيضاً العلوم الاقتصادية والمحاسبة بجامعة الجزائر 1. هدفي التطور في المحاسبة والتقارير المالية وتحليل البيانات ومراقبة التسيير، والمساهمة في مشاريع مهنية دولية.",
+exp_title:"الخبرة المهنية", lbl_now:"المنصب الحالي", lbl_prev:"منصب سابق",
+exp_drf:"المديرية الجهوية للنقل بالسكك الحديدية لمنطقة الجزائر (DRF Alger) – SNTF",
+e0_t:"دائرة المحاسبة والمالية",
+e1_t:"دائرة المستخدمين والإدارة",
+e2_t:"الدائرة الطبية", e2_o:"مديرية الموارد البشرية – SNTF",
+e3_t:"قسم المستخدمين", e3_o:"القاعدة الرئيسية لصيانة القاطرات – SNTF",
 skills_title:"المهارات المهنية",
+sk_acc:"المحاسبة", sk_genacc:"المحاسبة العامة – متوسط", sk_mc:"مراقبة التسيير (قيد التعلم)",
 sk_data:"البيانات وذكاء الأعمال", sk_excel:"Excel – متقدم", sk_stats:"الإحصاء الوصفي والاستدلالي",
 sk_hr:"الموارد البشرية والإدارة", sk_personnel:"تسيير شؤون المستخدمين", sk_training:"التكوين والتمهين", sk_health:"إحصاءات طب العمل", sk_docs:"وثائق وملفات الموارد البشرية",
-sk_acc:"المحاسبة", sk_genacc:"المحاسبة العامة – متوسط", sk_mc:"مراقبة التسيير (قيد التعلم)",
 sk_lang:"اللغات", lang_ar:"العربية – اللغة الأم", lang_fr:"الفرنسية – جيد", lang_en:"الإنجليزية – أساسي",
 proj_title:"المشاريع والأعمال",
 p1_t:"مراقبة التسيير", p1_d:"المساهمة في تطوير منصة لمراقبة التسيير متعلقة بالنشاطات الطبية.",
@@ -281,7 +338,7 @@ ct_wa:"أرسل لي رسالة", ct_li:"زيارة حسابي على LinkedIn"
 const TITLES = {
 en:"Brahim Chairi | Portfolio",
 fr:"Brahim Chairi | Portfolio",
-ar:"ابراهيم شعيري | Portfolio"
+ar:"شعيري ابراهيم | Portfolio"
 };
 
 function setLang(l){
