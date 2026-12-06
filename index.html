@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +7,7 @@
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#f4f7fb;color:#172033;line-height:1.7}
 header{background:#0b1730;color:white;padding:20px}
 nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}
@@ -15,7 +15,7 @@ nav a{color:white;text-decoration:none;margin:5px}
 .hero{background:linear-gradient(135deg,#0b1730,#164e8a);color:white;padding:90px 20px}
 .container{max-width:1100px;margin:auto}
 .hero h1{font-size:48px;margin-bottom:15px}
-.hero p{font-size:18px;color:#dbeafe;max-width:700px}
+.hero p{font-size:18px;color:#dbeafe;max-width:760px}
 .btn{display:inline-block;background:#22d3ee;color:#082032;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin:15px 8px 0 0}
 .btn2{background:transparent;color:white;border:1px solid white}
 section{padding:65px 20px}
@@ -23,10 +23,12 @@ h2{font-size:32px;margin-bottom:25px;color:#12305a}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
 .card{background:white;padding:25px;border-radius:14px;box-shadow:0 5px 20px #00000008}
 .card h3{margin-bottom:12px;color:#164e8a}
-.skills span{display:inline-block;background:#e0edff;padding:8px 14px;border-radius:20px;margin:5px}
+.card p{margin-bottom:10px}
+.skills span{display:inline-block;background:#e0edff;padding:8px 14px;border-radius:20px;margin:5px 5px 5px 0}
 .dark{background:#0b1730;color:white}
 .dark h2{color:#22d3ee}
 .contact a{color:#22d3ee}
+.note{color:#5b6b85;font-style:italic;margin-top:20px}
 footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 </style>
 </head>
@@ -48,9 +50,9 @@ footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 
 <div class="hero">
 <div class="container">
-<p>ACCOUNTING • DATA ANALYSIS • BUSINESS INTELLIGENCE</p>
+<p>DATA ANALYSIS • HR REPORTING • BUSINESS INTELLIGENCE</p>
 <h1>Brahim Chairi</h1>
-<p>Accounting professional and data enthusiast passionate about Excel, Power BI, Power Query and business reporting. Turning data into meaningful insights and better decisions.</p>
+<p>HR professional and data analyst. I work in personnel administration, training and occupational health statistics at SNTF (Algiers), using Excel, Power BI, Power Query and Python. I am also building a solid foundation in accounting and management control.</p>
 
 <a class="btn" href="#projects">Explore My Projects</a>
 <a class="btn btn2" href="#contact">Contact Me</a>
@@ -61,114 +63,3 @@ footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 <div class="container">
 <h2>About Me</h2>
 <div class="card">
-<p>I combine an academic background in Physics with accounting studies and professional experience in an organizational environment.</p>
-<p>I am interested in financial reporting, data analytics, process optimization and management control.</p>
-<p>My objective is to develop my expertise and contribute to international professional projects.</p>
-</div>
-</div>
-</section>
-
-<section id="skills">
-<div class="container">
-<h2>Professional Skills</h2>
-<div class="skills">
-<span>Microsoft Excel – Advanced</span>
-<span>Power BI – Advanced</span>
-<span>Power Query – Advanced</span>
-<span>Accounting</span>
-<span>Data Analysis</span>
-<span>Business Reporting</span>
-<span>Management Control</span>
-</div>
-</div>
-</section>
-
-<section id="projects">
-<div class="container">
-<h2>Projects & Portfolio</h2>
-<div class="cards">
-
-<div class="card">
-<h3>Management Control</h3>
-<p>Contribution to the development of a management-control platform related to medical activities.</p>
-</div>
-
-<div class="card">
-<h3>Excel Reporting</h3>
-<p>Data organization, spreadsheet analysis, reporting structures and workflow improvement.</p>
-</div>
-
-<div class="card">
-<h3>Power BI Dashboards</h3>
-<p>Business intelligence concepts, KPI visualization and interactive reporting.</p>
-<p><em>Demo projects and report links can be added here.</em></p>
-</div>
-
-</div>
-</div>
-</section>
-
-<section id="cv">
-
-<section id="cv">
-  <div class="container">
-    <h2>My Professional Resume</h2>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>🇬🇧 English CV</h3>
-        <p>Professional Resume – English Version</p>
-        <a class="btn"
-           href="CV_Brahim_Chairi_EN.pdf"
-           download>
-           Download English CV
-        </a>
-      </div>
-
-      <div class="card">
-        <h3>🇫🇷 CV Français</h3>
-        <p>Curriculum Vitae – Version Française</p>
-        <a class="btn"
-           href="CV_Brahim_Chairi_FR.pdf"
-           download>
-           Télécharger le CV
-        </a>
-      </div>
-
-    </div>
-  </div>
-</section>
-  
-<section id="contact" class="dark contact">
-<div class="container">
-<h2>Let's Connect</h2>
-<p>Feel free to contact me for opportunities, collaboration and professional projects.</p>
-
-<div class="cards" style="margin-top:25px">
-
-<div class="card">
-<h3>Email</h3>
-<a href="mailto:chairibrahim.chiffres@gmail.com">chairibrahim.chiffres@gmail.com</a>
-</div>
-
-<div class="card">
-<h3>WhatsApp</h3>
-<a href="https://wa.me/213559397438" target="_blank">Send me a message</a>
-</div>
-
-<div class="card">
-<h3>LinkedIn</h3>
-<a href="https://www.linkedin.com/in/brahim-chairi-b5a79844b/" target="_blank">Visit my LinkedIn Profile</a>
-</div>
-
-</div>
-</div>
-</section>
-
-<footer>
-© 2026 Brahim Chairi | Professional Portfolio
-</footer>
-
-</body>
-</html>
