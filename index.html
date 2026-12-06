@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,15 +8,18 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f4f7fb;color:#172033;line-height:1.7}
+body{font-family:Arial,Tahoma,sans-serif;background:#f4f7fb;color:#172033;line-height:1.7}
 header{background:#0b1730;color:white;padding:20px}
-nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}
+nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
 nav a{color:white;text-decoration:none;margin:5px}
+.lang{display:inline-flex;gap:6px;margin-inline-start:15px}
+.lang button{background:transparent;color:white;border:1px solid #ffffff80;border-radius:6px;padding:4px 10px;cursor:pointer;font-weight:bold}
+.lang button.active{background:#22d3ee;color:#082032;border-color:#22d3ee}
 .hero{background:linear-gradient(135deg,#0b1730,#164e8a);color:white;padding:90px 20px}
 .container{max-width:1100px;margin:auto}
 .hero h1{font-size:48px;margin-bottom:15px}
 .hero p{font-size:18px;color:#dbeafe;max-width:760px}
-.btn{display:inline-block;background:#22d3ee;color:#082032;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin:15px 8px 0 0}
+.btn{display:inline-block;background:#22d3ee;color:#082032;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin:15px 0 0 8px;margin-inline:0 8px}
 .btn2{background:transparent;color:white;border:1px solid white}
 section{padding:65px 20px}
 h2{font-size:32px;margin-bottom:25px;color:#12305a}
@@ -24,7 +27,7 @@ h2{font-size:32px;margin-bottom:25px;color:#12305a}
 .card{background:white;padding:25px;border-radius:14px;box-shadow:0 5px 20px #00000008}
 .card h3{margin-bottom:12px;color:#164e8a}
 .card p{margin-bottom:10px}
-.skills span{display:inline-block;background:#e0edff;padding:8px 14px;border-radius:20px;margin:5px 5px 5px 0}
+.skills span{display:inline-block;background:#e0edff;padding:8px 14px;border-radius:20px;margin:5px;margin-inline:0 5px}
 .dark{background:#0b1730;color:white}
 .dark h2{color:#22d3ee}
 .contact a{color:#22d3ee}
@@ -39,27 +42,271 @@ footer{text-align:center;background:#071124;color:#aaa;padding:25px}
 <nav>
 <strong>BRAHIM CHAIRI</strong>
 <div>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#cv">CV</a>
-<a href="#contact">Contact</a>
+<a href="#about" data-i18n="nav_about">About</a>
+<a href="#skills" data-i18n="nav_skills">Skills</a>
+<a href="#projects" data-i18n="nav_projects">Projects</a>
+<a href="#cv" data-i18n="nav_cv">CV</a>
+<a href="#contact" data-i18n="nav_contact">Contact</a>
+<span class="lang">
+<button type="button" data-lang="en">EN</button>
+<button type="button" data-lang="fr">FR</button>
+<button type="button" data-lang="ar">AR</button>
+</span>
 </div>
 </nav>
 </header>
 
 <div class="hero">
 <div class="container">
-<p>DATA ANALYSIS • HR REPORTING • BUSINESS INTELLIGENCE</p>
+<p data-i18n="hero_tag">DATA ANALYSIS • HR REPORTING • BUSINESS INTELLIGENCE</p>
 <h1>Brahim Chairi</h1>
-<p>HR professional and data analyst. I work in personnel administration, training and occupational health statistics at SNTF (Algiers), using Excel, Power BI, Power Query and Python. I am also building a solid foundation in accounting and management control.</p>
+<p data-i18n="hero_desc">HR professional and data analyst. I work in personnel administration, training and occupational health statistics at SNTF (Algiers), using Excel, Power BI, Power Query and Python. I am also building a solid foundation in accounting and management control.</p>
 
-<a class="btn" href="#projects">Explore My Projects</a>
-<a class="btn btn2" href="#contact">Contact Me</a>
+<a class="btn" href="#projects" data-i18n="btn_projects">Explore My Projects</a>
+<a class="btn btn2" href="#contact" data-i18n="btn_contact">Contact Me</a>
 </div>
 </div>
 
 <section id="about">
 <div class="container">
-<h2>About Me</h2>
+<h2 data-i18n="about_title">About Me</h2>
 <div class="card">
+<p data-i18n="about_1">I have a scientific background: a Bachelor's degree in Fundamental Physics and Master-level studies in Theoretical Physics at USTHB. This shaped my analytical and structured way of working.</p>
+<p data-i18n="about_2">I work in Human Resources at SNTF (Algiers). I manage personnel files, training and apprenticeship, occupational medicine records and medical statistics.</p>
+<p data-i18n="about_3">I am now studying economics and accounting at the University of Algiers 1. My goal is to move towards data analysis, financial reporting and management control, and to contribute to international professional projects.</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<h2 data-i18n="skills_title">Professional Skills</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3 data-i18n="sk_data">Data & BI</h3>
+<div class="skills">
+<span data-i18n="sk_excel">Excel – Advanced</span>
+<span>Power BI</span>
+<span>Power Query</span>
+<span>Python</span>
+<span data-i18n="sk_stats">Descriptive & Inferential Statistics</span>
+</div>
+</div>
+
+<div class="card">
+<h3 data-i18n="sk_hr">HR & Administration</h3>
+<div class="skills">
+<span data-i18n="sk_personnel">Personnel Administration</span>
+<span data-i18n="sk_training">Training & Apprenticeship</span>
+<span data-i18n="sk_health">Occupational Health Statistics</span>
+<span data-i18n="sk_docs">HR Documents & Files</span>
+</div>
+</div>
+
+<div class="card">
+<h3 data-i18n="sk_acc">Accounting</h3>
+<div class="skills">
+<span data-i18n="sk_genacc">General Accounting – Intermediate</span>
+<span>PC Compta</span>
+<span>PC Paie</span>
+<span data-i18n="sk_mc">Management Control (learning)</span>
+</div>
+</div>
+
+<div class="card">
+<h3 data-i18n="sk_lang">Languages</h3>
+<div class="skills">
+<span data-i18n="lang_ar">Arabic – Native</span>
+<span data-i18n="lang_fr">French – Good</span>
+<span data-i18n="lang_en">English – Basic</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2 data-i18n="proj_title">Projects & Portfolio</h2>
+<div class="cards">
+
+<div class="card">
+<h3 data-i18n="p1_t">Management Control</h3>
+<p data-i18n="p1_d">Contribution to the development of a management-control platform related to medical activities.</p>
+</div>
+
+<div class="card">
+<h3 data-i18n="p2_t">HR & Medical Statistics Reporting</h3>
+<p data-i18n="p2_d">Preparation of reports and statistics on occupational medicine activity, using Excel and spreadsheet analysis.</p>
+</div>
+
+<div class="card">
+<h3 data-i18n="p3_t">Training Data Tracking</h3>
+<p data-i18n="p3_d">Organization and follow-up of training and apprenticeship data, with clear reporting structures.</p>
+</div>
+
+</div>
+<p class="note" data-i18n="proj_note">Demo projects (Power BI dashboards and Excel models built with anonymized sample data) are coming soon.</p>
+</div>
+</section>
+
+<section id="cv">
+<div class="container">
+<h2 data-i18n="cv_title">My Professional Resume</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🇬🇧 English CV</h3>
+<p data-i18n="cv_en_d">Professional Resume – English Version</p>
+<a class="btn" href="CV_Brahim_Chairi_EN.pdf" download>Download English CV</a>
+</div>
+
+<div class="card">
+<h3>🇫🇷 CV Français</h3>
+<p data-i18n="cv_fr_d">Curriculum Vitae – French Version</p>
+<a class="btn" href="CV_Brahim_Chairi_FR.pdf" download>Télécharger le CV</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact" class="dark contact">
+<div class="container">
+<h2 data-i18n="ct_title">Let's Connect</h2>
+<p data-i18n="ct_intro">Feel free to contact me for opportunities, collaboration and professional projects.</p>
+
+<div class="cards" style="margin-top:25px">
+
+<div class="card">
+<h3>Email</h3>
+<a href="mailto:chairibrahim.chiffres@gmail.com">chairibrahim.chiffres@gmail.com</a>
+</div>
+
+<div class="card">
+<h3>WhatsApp</h3>
+<a href="https://wa.me/213559397438" target="_blank" data-i18n="ct_wa">Send me a message</a>
+</div>
+
+<div class="card">
+<h3>LinkedIn</h3>
+<a href="https://www.linkedin.com/in/brahim-chairi-b5a79844b/" target="_blank" data-i18n="ct_li">Visit my LinkedIn Profile</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Brahim Chairi | Professional Portfolio
+</footer>
+
+<script>
+const T = {
+en: {
+nav_about:"About", nav_skills:"Skills", nav_projects:"Projects", nav_cv:"CV", nav_contact:"Contact",
+hero_tag:"DATA ANALYSIS • HR REPORTING • BUSINESS INTELLIGENCE",
+hero_desc:"HR professional and data analyst. I work in personnel administration, training and occupational health statistics at SNTF (Algiers), using Excel, Power BI, Power Query and Python. I am also building a solid foundation in accounting and management control.",
+btn_projects:"Explore My Projects", btn_contact:"Contact Me",
+about_title:"About Me",
+about_1:"I have a scientific background: a Bachelor's degree in Fundamental Physics and Master-level studies in Theoretical Physics at USTHB. This shaped my analytical and structured way of working.",
+about_2:"I work in Human Resources at SNTF (Algiers). I manage personnel files, training and apprenticeship, occupational medicine records and medical statistics.",
+about_3:"I am now studying economics and accounting at the University of Algiers 1. My goal is to move towards data analysis, financial reporting and management control, and to contribute to international professional projects.",
+skills_title:"Professional Skills",
+sk_data:"Data & BI", sk_excel:"Excel – Advanced", sk_stats:"Descriptive & Inferential Statistics",
+sk_hr:"HR & Administration", sk_personnel:"Personnel Administration", sk_training:"Training & Apprenticeship", sk_health:"Occupational Health Statistics", sk_docs:"HR Documents & Files",
+sk_acc:"Accounting", sk_genacc:"General Accounting – Intermediate", sk_mc:"Management Control (learning)",
+sk_lang:"Languages", lang_ar:"Arabic – Native", lang_fr:"French – Good", lang_en:"English – Basic",
+proj_title:"Projects & Portfolio",
+p1_t:"Management Control", p1_d:"Contribution to the development of a management-control platform related to medical activities.",
+p2_t:"HR & Medical Statistics Reporting", p2_d:"Preparation of reports and statistics on occupational medicine activity, using Excel and spreadsheet analysis.",
+p3_t:"Training Data Tracking", p3_d:"Organization and follow-up of training and apprenticeship data, with clear reporting structures.",
+proj_note:"Demo projects (Power BI dashboards and Excel models built with anonymized sample data) are coming soon.",
+cv_title:"My Professional Resume", cv_en_d:"Professional Resume – English Version", cv_fr_d:"Curriculum Vitae – French Version",
+ct_title:"Let's Connect", ct_intro:"Feel free to contact me for opportunities, collaboration and professional projects.",
+ct_wa:"Send me a message", ct_li:"Visit my LinkedIn Profile"
+},
+fr: {
+nav_about:"À propos", nav_skills:"Compétences", nav_projects:"Projets", nav_cv:"CV", nav_contact:"Contact",
+hero_tag:"ANALYSE DE DONNÉES • REPORTING RH • BUSINESS INTELLIGENCE",
+hero_desc:"Gestionnaire RH et analyste de données. Je travaille dans la gestion administrative du personnel, la formation et les statistiques de médecine du travail à la SNTF (Alger), avec Excel, Power BI, Power Query et Python. Je construis aussi une base solide en comptabilité et en contrôle de gestion.",
+btn_projects:"Voir mes projets", btn_contact:"Me contacter",
+about_title:"À propos de moi",
+about_1:"J'ai une formation scientifique : une Licence en Physique fondamentale et des études de niveau Master en Physique théorique à l'USTHB. Cette formation a façonné ma façon de travailler, analytique et structurée.",
+about_2:"Je travaille dans les Ressources Humaines à la SNTF (Alger). Je gère les dossiers du personnel, la formation et l'apprentissage, les dossiers de médecine du travail et les statistiques médicales.",
+about_3:"J'étudie actuellement les sciences économiques et la comptabilité à l'Université d'Alger 1. Mon objectif est d'évoluer vers l'analyse de données, le reporting financier et le contrôle de gestion, et de contribuer à des projets professionnels internationaux.",
+skills_title:"Compétences professionnelles",
+sk_data:"Données & BI", sk_excel:"Excel – Avancé", sk_stats:"Statistiques descriptives et inférentielles",
+sk_hr:"RH & Administration", sk_personnel:"Gestion administrative du personnel", sk_training:"Formation & Apprentissage", sk_health:"Statistiques de médecine du travail", sk_docs:"Documents et dossiers RH",
+sk_acc:"Comptabilité", sk_genacc:"Comptabilité générale – Intermédiaire", sk_mc:"Contrôle de gestion (en apprentissage)",
+sk_lang:"Langues", lang_ar:"Arabe – Langue maternelle", lang_fr:"Français – Bon", lang_en:"Anglais – Basique",
+proj_title:"Projets & Portfolio",
+p1_t:"Contrôle de gestion", p1_d:"Contribution au développement d'une plateforme de contrôle de gestion liée aux activités médicales.",
+p2_t:"Reporting RH et statistiques médicales", p2_d:"Préparation de rapports et de statistiques sur l'activité de médecine du travail, avec Excel et l'analyse de tableurs.",
+p3_t:"Suivi des données de formation", p3_d:"Organisation et suivi des données de formation et d'apprentissage, avec des structures de reporting claires.",
+proj_note:"Des projets de démonstration (tableaux de bord Power BI et modèles Excel avec des données fictives anonymisées) arrivent bientôt.",
+cv_title:"Mon CV professionnel", cv_en_d:"CV professionnel – Version anglaise", cv_fr_d:"Curriculum Vitae – Version française",
+ct_title:"Restons en contact", ct_intro:"N'hésitez pas à me contacter pour des opportunités, des collaborations et des projets professionnels.",
+ct_wa:"Envoyez-moi un message", ct_li:"Voir mon profil LinkedIn"
+},
+ar: {
+nav_about:"نبذة عني", nav_skills:"المهارات", nav_projects:"المشاريع", nav_cv:"السيرة الذاتية", nav_contact:"تواصل",
+hero_tag:"تحليل البيانات • تقارير الموارد البشرية • ذكاء الأعمال",
+hero_desc:"مختص في الموارد البشرية ومحلل بيانات. عملت في تسيير شؤون المستخدمين والتكوين والإحصاءات الطبية في SNTF بالجزائر العاصمة، باستعمال Excel وPower BI وPower Query وPython. كما أبني أساساً متيناً في المحاسبة ومراقبة التسيير.",
+btn_projects:"اكتشف مشاريعي", btn_contact:"تواصل معي",
+about_title:"نبذة عني",
+about_1:"لدي خلفية علمية: ليسانس في الفيزياء الأساسية ودراسات على مستوى الماستر في الفيزياء النظرية بجامعة USTHB. وقد صقلت هذه الخلفية أسلوبي التحليلي والمنظم في العمل.",
+about_2:"أعمل في الموارد البشرية بـ SNTF (الجزائر العاصمة)، حيث سيّرت ملفات المستخدمين والتكوين والتمهين وملفات طب العمل والإحصاءات الطبية.",
+about_3:"أدرس حالياً العلوم الاقتصادية والمحاسبة بجامعة الجزائر 1. هدفي التوجه نحو تحليل البيانات والتقارير المالية ومراقبة التسيير، والمساهمة في مشاريع مهنية دولية.",
+skills_title:"المهارات المهنية",
+sk_data:"البيانات وذكاء الأعمال", sk_excel:"Excel – متقدم", sk_stats:"الإحصاء الوصفي والاستدلالي",
+sk_hr:"الموارد البشرية والإدارة", sk_personnel:"تسيير شؤون المستخدمين", sk_training:"التكوين والتمهين", sk_health:"إحصاءات طب العمل", sk_docs:"وثائق وملفات الموارد البشرية",
+sk_acc:"المحاسبة", sk_genacc:"المحاسبة العامة – متوسط", sk_mc:"مراقبة التسيير (قيد التعلم)",
+sk_lang:"اللغات", lang_ar:"العربية – اللغة الأم", lang_fr:"الفرنسية – جيد", lang_en:"الإنجليزية – أساسي",
+proj_title:"المشاريع والأعمال",
+p1_t:"مراقبة التسيير", p1_d:"المساهمة في تطوير منصة لمراقبة التسيير متعلقة بالنشاطات الطبية.",
+p2_t:"تقارير الموارد البشرية والإحصاءات الطبية", p2_d:"إعداد تقارير وإحصاءات حول نشاط طب العمل باستعمال Excel وتحليل الجداول.",
+p3_t:"متابعة بيانات التكوين", p3_d:"تنظيم ومتابعة بيانات التكوين والتمهين ضمن هياكل تقارير واضحة.",
+proj_note:"مشاريع تجريبية (لوحات Power BI ونماذج Excel ببيانات وهمية مجهولة الهوية) قريباً.",
+cv_title:"سيرتي الذاتية المهنية", cv_en_d:"السيرة الذاتية – النسخة الإنجليزية", cv_fr_d:"السيرة الذاتية – النسخة الفرنسية",
+ct_title:"لنبقَ على تواصل", ct_intro:"لا تتردد في التواصل معي بخصوص فرص العمل والتعاون والمشاريع المهنية.",
+ct_wa:"أرسل لي رسالة", ct_li:"زيارة حسابي على LinkedIn"
+}
+};
+
+const TITLES = {
+en:"Brahim Chairi | Portfolio",
+fr:"Brahim Chairi | Portfolio",
+ar:"ابراهيم شعيري | Portfolio"
+};
+
+function setLang(l){
+  if(!T[l]) l = "en";
+  document.documentElement.lang = l;
+  document.documentElement.dir = (l === "ar") ? "rtl" : "ltr";
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var v = T[l][el.getAttribute("data-i18n")];
+    if(v) el.textContent = v;
+  });
+  document.querySelectorAll(".lang button").forEach(function(b){
+    b.classList.toggle("active", b.getAttribute("data-lang") === l);
+  });
+  document.title = TITLES[l];
+  try{ localStorage.setItem("lang", l); }catch(e){}
+}
+
+document.querySelectorAll(".lang button").forEach(function(b){
+  b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang")); });
+});
+
+var saved = "en";
+try{ saved = localStorage.getItem("lang") || "en"; }catch(e){}
+setLang(saved);
+</script>
+
+</body>
+</html>
