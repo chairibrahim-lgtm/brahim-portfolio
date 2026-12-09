@@ -1,368 +1,348 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Brahim Chairi | Portfolio</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta id="desc" name="description" content="Brahim Chaïri — Accounting & Finance, Data Analysis, Excel, Power BI, Power Query and Python.">
+<title>Brahim Chaïri | Accounting & Data Analytics</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Tahoma,sans-serif;background:#f4f7fb;color:#172033;line-height:1.7}
-header{background:#0b1730;color:white;padding:20px}
-nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-nav a{color:white;text-decoration:none;margin:5px}
-.lang{display:inline-flex;gap:6px;margin-inline-start:15px}
-.lang button{background:transparent;color:white;border:1px solid #ffffff80;border-radius:6px;padding:4px 10px;cursor:pointer;font-weight:bold}
-.lang button.active{background:#22d3ee;color:#082032;border-color:#22d3ee}
-.hero{background:linear-gradient(135deg,#0b1730,#164e8a);color:white;padding:90px 20px}
-.container{max-width:1100px;margin:auto}
-.hero h1{font-size:48px;margin-bottom:15px}
-.hero p{font-size:18px;color:#dbeafe;max-width:760px}
-.btn{display:inline-block;background:#22d3ee;color:#082032;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin:15px 0 0 8px;margin-inline:0 8px}
-.btn2{background:transparent;color:white;border:1px solid white}
-section{padding:65px 20px}
-h2{font-size:32px;margin-bottom:25px;color:#12305a}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.card{background:white;padding:25px;border-radius:14px;box-shadow:0 5px 20px #00000008}
-.card h3{margin-bottom:12px;color:#164e8a}
-.card p{margin-bottom:10px}
-.tag{display:inline-block;background:#22d3ee;color:#082032;border-radius:20px;padding:2px 12px;font-size:13px;font-weight:bold;margin-bottom:10px}
-.tag.prev{background:#e0edff;color:#164e8a}
-.skills span{display:inline-block;background:#e0edff;padding:8px 14px;border-radius:20px;margin:5px;margin-inline:0 5px}
-.dark{background:#0b1730;color:white}
-.dark h2{color:#22d3ee}
-.contact a{color:#22d3ee}
-.note{color:#5b6b85;font-style:italic;margin-top:20px}
-footer{text-align:center;background:#071124;color:#aaa;padding:25px}
+:root{--bg:#08111f;--s:#101d30;--s2:#15253b;--t:#edf4ff;--m:#a7b8cf;--a:#55e0c2;--l:#26364d}
+[data-theme=light]{--bg:#f3f7fc;--s:#fff;--s2:#eaf1f9;--t:#152238;--m:#586b83;--a:#087e70;--l:#d9e2ed}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.7 system-ui,Arial,Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}
+.w{width:min(1100px,92%);margin:auto}
+.bar{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--l);z-index:5}
+.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-weight:900}
+.logo b,.k{color:var(--a)}
+nav{display:flex;gap:20px;color:var(--m);font-size:.9rem}
+.tools{display:flex;gap:8px;align-items:center}
+button,.btn{border:1px solid var(--l);background:var(--s);color:var(--t);padding:10px 15px;border-radius:12px;cursor:pointer;font:inherit}
+.tools button{padding:7px 11px;font-size:.82rem}
+.tools button.on{background:var(--a);color:#06221d;border:0;font-weight:800}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;padding:80px 0}
+.k{font-size:.78rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.1;letter-spacing:-2px;margin:14px 0}
+.hero h1 em{font-style:normal;color:var(--a)}
+.lead,.muted,p{color:var(--m)}
+.lead{font-size:1.1rem}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:25px 0}
+.btn.primary{background:var(--a);color:#06221d;border:0;font-weight:800}
+.profile,.card{background:linear-gradient(145deg,var(--s),var(--s2));border:1px solid var(--l);border-radius:22px;padding:24px}
+.avatar{height:88px;width:88px;border-radius:24px;background:linear-gradient(135deg,var(--a),#83b7ff);display:grid;place-items:center;color:#081522;font-size:2rem;font-weight:900}
+.profile h2{margin-bottom:0}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
+.pill{border:1px solid var(--l);border-radius:99px;padding:4px 10px;color:var(--m);font-size:.8rem}
+.sec{padding:60px 0}
+.head{max-width:720px;margin-bottom:25px}
+.head h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:8px 0;line-height:1.25}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card h3{margin:8px 0}
+.card p{margin-bottom:0}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.skill{padding:16px;background:var(--s);border:1px solid var(--l);border-radius:14px}
+.skill strong{display:block}
+.skill span{color:var(--m);font-size:.9rem}
+.tag{font-size:.75rem;color:var(--a);font-weight:800;letter-spacing:1px}
+.project{min-height:210px;display:flex;flex-direction:column}
+.timeline{border-inline-start:2px solid var(--l);padding-inline-start:22px}
+.event{padding-bottom:22px;position:relative}
+.event:before{content:'';position:absolute;inset-inline-start:-29px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--a)}
+.event h3{margin:0}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:clamp(24px,5vw,45px);border:1px solid var(--l);border-radius:24px;background:linear-gradient(135deg,var(--s),var(--s2))}
+.contact a:not(.btn){color:var(--a)}
+.foot{padding:28px 0;border-top:1px solid var(--l);color:var(--m);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.note{font-size:.84rem;color:var(--m)}
+[dir=rtl] .hero h1,[dir=rtl] .k,[dir=rtl] .tag{letter-spacing:0}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:55px 0}.grid{grid-template-columns:1fr 1fr}nav{gap:10px}.hide{display:none}}
+@media(max-width:560px){.grid,.skills{grid-template-columns:1fr}.contact{flex-direction:column;align-items:flex-start}.nav{padding:10px 0;flex-wrap:wrap}nav{font-size:.8rem;gap:10px}.hero h1{letter-spacing:-1px}.tt{display:none}}
 </style>
 </head>
-
 <body>
 
-<header>
+<header class="bar">
+<div class="w nav">
+<a class="logo" href="#home"><span data-i18n="logo">BRAHIM</span><b>.</b></a>
 <nav>
-<strong data-i18n="brand">BRAHIM CHAIRI</strong>
-<div>
 <a href="#about" data-i18n="nav_about">About</a>
-<a href="#experience" data-i18n="nav_exp">Experience</a>
 <a href="#skills" data-i18n="nav_skills">Skills</a>
 <a href="#projects" data-i18n="nav_projects">Projects</a>
-<a href="#cv" data-i18n="nav_cv">CV</a>
+<a class="hide" href="#experience" data-i18n="nav_exp">Experience</a>
 <a href="#contact" data-i18n="nav_contact">Contact</a>
-<span class="lang">
+</nav>
+<div class="tools">
 <button type="button" data-lang="en">EN</button>
 <button type="button" data-lang="fr">FR</button>
 <button type="button" data-lang="ar">AR</button>
-</span>
+<button type="button" id="theme">☼<span class="tt"> <span data-i18n="theme">Theme</span></span></button>
 </div>
-</nav>
+</div>
 </header>
 
-<div class="hero">
-<div class="container">
-<p data-i18n="hero_tag">ACCOUNTING & FINANCE • DATA ANALYSIS • BUSINESS INTELLIGENCE</p>
-<h1 data-i18n="name">Brahim Chairi</h1>
-<p data-i18n="hero_desc">Accounting professional and data analyst at SNTF (DRF Algiers), working in the Accounting and Finance Department. I come from an HR and administration background and use Excel, Power BI, Power Query and Python to turn data into clear reports.</p>
+<main>
 
-<a class="btn" href="#projects" data-i18n="btn_projects">Explore My Projects</a>
-<a class="btn btn2" href="#contact" data-i18n="btn_contact">Contact Me</a>
+<section class="w hero" id="home">
+<div>
+<div class="k" data-i18n="k_home">Accounting · Finance · Data Analytics</div>
+<h1><span data-i18n="h1a">Turning numbers into</span><br><em data-i18n="h1b">useful insights.</em></h1>
+<p class="lead" data-i18n="lead">Accounting and data-analysis professional at SNTF. Five years of experience across HR administration, reporting and now accounting and finance. I combine a scientific background with hands-on practice in Excel, Power Query, Power BI and Python.</p>
+<div class="actions">
+<a class="btn primary" href="#projects" data-i18n="btn_proj">Explore projects ↗</a>
+<a class="btn" href="CV_Brahim_Chairi_EN.pdf" download>CV English ↓</a>
+<a class="btn" href="CV_Brahim_Chairi_FR.pdf" download>CV Français ↓</a>
+<a class="btn" href="#contact" data-i18n="nav_contact">Contact</a>
 </div>
+<p class="note" data-i18n="hero_note">Algiers, Algeria · Interested in relevant international opportunities</p>
 </div>
-
-<section id="about">
-<div class="container">
-<h2 data-i18n="about_title">About Me</h2>
-<div class="card">
-<p data-i18n="about_1">I have a scientific background: a Bachelor's degree in Fundamental Physics, followed by three of the four semesters of a Master's in Theoretical Physics at USTHB, which I did not complete. This shaped my analytical and structured way of working.</p>
-<p data-i18n="about_2">I currently work in the Accounting and Finance Department of the Regional Railway Directorate of Algiers (DRF Alger), SNTF. Before that, I worked in HR and administration, in personnel management and occupational medicine records and statistics.</p>
-<p data-i18n="about_3">I am also studying economics and accounting at the University of Algiers 1. My goal is to develop in accounting, financial reporting, data analysis and management control, and to contribute to international professional projects.</p>
+<aside class="profile">
+<div class="avatar">BC</div>
+<h2 data-i18n="nm">Brahim Chaïri</h2>
+<div class="muted" data-i18n="pf_sub">Accounting & Finance | Data Analysis | HR Management</div>
+<div class="pills">
+<span class="pill" data-i18n="pill_excel">Excel Advanced</span>
+<span class="pill">Power Query</span>
+<span class="pill">Power BI</span>
+<span class="pill">Python</span>
+<span class="pill">PC Compta</span>
+<span class="pill">PC Paie</span>
 </div>
-</div>
+</aside>
 </section>
 
-<section id="experience">
-<div class="container">
-<h2 data-i18n="exp_title">Professional Experience</h2>
-<div class="cards">
-
-<div class="card">
-<span class="tag" data-i18n="lbl_now">Current position</span>
-<h3 data-i18n="e0_t">Accounting & Finance Department</h3>
-<p data-i18n="exp_drf">Regional Railway Directorate of Algiers (DRF Alger) – SNTF</p>
+<section class="sec" id="about"><div class="w">
+<div class="head">
+<div class="k" data-i18n="k_about">Profile</div>
+<h2 data-i18n="ab_h">Business context, analytical thinking.</h2>
+<p data-i18n="ab_p">Currently working within the Accounting and Finance Department of the Regional Railway Directorate of Algiers, after previous assignments across personnel administration, occupational health and training. I aim to develop further in accounting, finance and management control while applying data tools to improve reporting clarity and reliability.</p>
 </div>
-
-<div class="card">
-<span class="tag prev" data-i18n="lbl_prev">Previous position</span>
-<h3 data-i18n="e1_t">Personnel & Administration Department</h3>
-<p data-i18n="exp_drf">Regional Railway Directorate of Algiers (DRF Alger) – SNTF</p>
+<div class="grid">
+<article class="card"><h3 data-i18n="c1t">📈 Data-driven reporting</h3><p data-i18n="c1d">Preparing, checking and presenting operational information through structured reports and indicators.</p></article>
+<article class="card"><h3 data-i18n="c2t">🧾 Accounting orientation</h3><p data-i18n="c2d">Building on accounting fundamentals and current studies to strengthen finance and management-control expertise.</p></article>
+<article class="card"><h3 data-i18n="c3t">🔄 Process mindset</h3><p data-i18n="c3d">Interested in reliable data flows, repeatable transformations and better recurring reporting.</p></article>
 </div>
+</div></section>
 
-<div class="card">
-<span class="tag prev" data-i18n="lbl_prev">Previous position</span>
-<h3 data-i18n="e2_t">Medical Department</h3>
-<p data-i18n="e2_o">Human Resources Directorate – SNTF</p>
+<section class="sec" id="skills"><div class="w">
+<div class="head">
+<div class="k" data-i18n="k_tool">Toolkit</div>
+<h2 data-i18n="sk_h">Skills & tools</h2>
+<p data-i18n="sk_p">Competencies and knowledge areas reflected in my CV.</p>
 </div>
-
-<div class="card">
-<span class="tag prev" data-i18n="lbl_prev">Previous position</span>
-<h3 data-i18n="e3_t">Personnel Section</h3>
-<p data-i18n="e3_o">Main Locomotive Maintenance Base – SNTF</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<section id="skills">
-<div class="container">
-<h2 data-i18n="skills_title">Professional Skills</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3 data-i18n="sk_acc">Accounting</h3>
 <div class="skills">
-<span data-i18n="sk_genacc">General Accounting – Intermediate</span>
-<span>PC Compta</span>
-<span>PC Paie</span>
-<span data-i18n="sk_mc">Management Control (learning)</span>
+<div class="skill"><strong data-i18n="s1t">Accounting & payroll software</strong><span data-i18n="s1d">PC Compta — intermediate · PC Paie — intermediate</span></div>
+<div class="skill"><strong data-i18n="s2t">Microsoft Excel — Advanced</strong><span data-i18n="s2d">Advanced formulas, PivotTables and dashboards</span></div>
+<div class="skill"><strong data-i18n="s3t">Power Query</strong><span data-i18n="s3d">Data preparation, cleaning and transformation</span></div>
+<div class="skill"><strong data-i18n="s4t">Power BI</strong><span data-i18n="s4d">Reporting, KPI tracking and visual analysis</span></div>
+<div class="skill"><strong data-i18n="s5t">Python</strong><span data-i18n="s5d">Data handling and analytical practice</span></div>
+<div class="skill"><strong data-i18n="s6t">Statistics</strong><span data-i18n="s6d">Descriptive and inferential statistics</span></div>
+<div class="skill"><strong data-i18n="s7t">HR & administration</strong><span data-i18n="s7d">Personnel records, training and occupational-health statistics</span></div>
+<div class="skill"><strong data-i18n="s8t">Professional strengths</strong><span data-i18n="s8d">Rigor, analytical mindset, adaptability and teamwork</span></div>
 </div>
-</div>
+</div></section>
 
-<div class="card">
-<h3 data-i18n="sk_data">Data & BI</h3>
-<div class="skills">
-<span data-i18n="sk_excel">Excel – Advanced</span>
-<span>Power BI</span>
-<span>Power Query</span>
-<span>Python</span>
-<span data-i18n="sk_stats">Descriptive & Inferential Statistics</span>
+<section class="sec" id="projects"><div class="w">
+<div class="head">
+<div class="k" data-i18n="k_proj">Portfolio work</div>
+<h2 data-i18n="pj_h">Selected work</h2>
+<p data-i18n="pj_p">Areas I have worked on professionally. Demo projects built with anonymized sample data are coming soon.</p>
 </div>
+<div class="grid">
+<article class="card project"><div class="tag" data-i18n="pj1g">Management control</div><h3 data-i18n="pj1t">Management-control platform</h3><p data-i18n="pj1d">Contribution to the development of a management-control platform related to medical activities.</p></article>
+<article class="card project"><div class="tag" data-i18n="pj2g">Excel · Reporting</div><h3 data-i18n="pj2t">HR & medical statistics reporting</h3><p data-i18n="pj2d">Preparation of reports and statistics on occupational medicine activity, using Excel and spreadsheet analysis.</p></article>
+<article class="card project"><div class="tag" data-i18n="pj3g">Training · Data</div><h3 data-i18n="pj3t">Training data tracking</h3><p data-i18n="pj3d">Organization and follow-up of training and apprenticeship data, with clear reporting structures.</p></article>
 </div>
+</div></section>
 
-<div class="card">
-<h3 data-i18n="sk_hr">HR & Administration</h3>
-<div class="skills">
-<span data-i18n="sk_personnel">Personnel Administration</span>
-<span data-i18n="sk_training">Training & Apprenticeship</span>
-<span data-i18n="sk_health">Occupational Health Statistics</span>
-<span data-i18n="sk_docs">HR Documents & Files</span>
+<section class="sec" id="experience"><div class="w">
+<div class="head">
+<div class="k" data-i18n="k_exp">Career</div>
+<h2 data-i18n="ex_h">Professional experience</h2>
+<p data-i18n="ex_p">National Railway Transport Company (SNTF) · Algiers, Algeria · 5 years</p>
 </div>
+<div class="timeline">
+<div class="event"><h3 data-i18n="e0t">Accounting & Finance Department — DRF Algiers</h3><div class="note" data-i18n="e0n">Current role</div><p data-i18n="e0d">Position within the Accounting and Finance Department of the Regional Railway Directorate of Algiers.</p></div>
+<div class="event"><h3 data-i18n="e1t">HR & Administration — Previous assignments</h3><div class="note" data-i18n="e1n">Personnel & Administration · Medical Department · Personnel Section, Main Locomotive Maintenance Base</div><p data-i18n="e1d">Collected, checked and updated employee data; prepared HR documents and reports; produced occupational-health statistics; monitored training plans and the training and apprenticeship tax; used Excel, Power Query and Power BI for reporting and indicator tracking.</p></div>
 </div>
+</div></section>
 
-<div class="card">
-<h3 data-i18n="sk_lang">Languages</h3>
-<div class="skills">
-<span data-i18n="lang_ar">Arabic – Native</span>
-<span data-i18n="lang_fr">French – Good</span>
-<span data-i18n="lang_en">English – Basic</span>
+<section class="sec" id="education"><div class="w">
+<div class="head">
+<div class="k" data-i18n="k_edu">Education & training</div>
+<h2 data-i18n="ed_h">Academic foundation</h2>
 </div>
+<div class="grid">
+<article class="card"><h3 data-i18n="ed1t">Bachelor’s in Accounting</h3><p data-i18n="ed1d">University of Algiers 1 (UFC) · 2026/2027 · Second year, in progress</p></article>
+<article class="card"><h3 data-i18n="ed2t">Master’s in Theoretical Physics</h3><p data-i18n="ed2d">USTHB · Studied 3 of 4 semesters · Not completed</p></article>
+<article class="card"><h3 data-i18n="ed3t">Bachelor’s in Fundamental Physics</h3><p data-i18n="ed3d">University of Boumerdès · 2017</p></article>
+<article class="card"><h3 data-i18n="ed4t">Excel</h3><p data-i18n="ed4d">SNTF · 2025</p></article>
+<article class="card"><h3 data-i18n="ed5t">Training & Apprenticeship Tax</h3><p data-i18n="ed5d">SNTF · 2024</p></article>
+<article class="card"><h3 data-i18n="ed6t">Languages</h3><p data-i18n="ed6d">Arabic: Native · French: Good · English: Basic</p></article>
 </div>
+</div></section>
 
+<section class="sec" id="contact"><div class="w">
+<div class="contact">
+<div>
+<div class="k" data-i18n="k_ct">Contact</div>
+<h2 data-i18n="ct_h">Let’s discuss opportunities.</h2>
+<p data-i18n="ct_p">Networking, collaboration and relevant career opportunities are welcome.</p>
+<p>
+<strong data-i18n="lbl_email">Email:</strong> <a href="mailto:chairibrahim.chiffres@gmail.com">chairibrahim.chiffres@gmail.com</a><br>
+<strong data-i18n="lbl_phone">Phone:</strong> <a dir="ltr" href="tel:+213557405067">+213 557 40 50 67</a><br>
+<strong data-i18n="lbl_wa">WhatsApp:</strong> <a href="https://wa.me/213557405067" target="_blank" rel="noopener" data-i18n="wa_link">Message me</a>
+</p>
+</div>
+<div class="actions">
+<a class="btn primary" href="mailto:chairibrahim.chiffres@gmail.com" data-i18n="btn_email">Email me ↗</a>
+<a class="btn" href="https://www.linkedin.com/in/brahim-chairi-b5a79844b/" target="_blank" rel="noopener">LinkedIn ↗</a>
 </div>
 </div>
-</section>
+</div></section>
 
-<section id="projects">
-<div class="container">
-<h2 data-i18n="proj_title">Projects & Portfolio</h2>
-<div class="cards">
-
-<div class="card">
-<h3 data-i18n="p1_t">Management Control</h3>
-<p data-i18n="p1_d">Contribution to the development of a management-control platform related to medical activities.</p>
-</div>
-
-<div class="card">
-<h3 data-i18n="p2_t">HR & Medical Statistics Reporting</h3>
-<p data-i18n="p2_d">Preparation of reports and statistics on occupational medicine activity, using Excel and spreadsheet analysis.</p>
-</div>
-
-<div class="card">
-<h3 data-i18n="p3_t">Training Data Tracking</h3>
-<p data-i18n="p3_d">Organization and follow-up of training and apprenticeship data, with clear reporting structures.</p>
-</div>
-
-</div>
-<p class="note" data-i18n="proj_note">Demo projects (Power BI dashboards and Excel models built with anonymized sample data) are coming soon.</p>
-</div>
-</section>
-
-<section id="cv">
-<div class="container">
-<h2 data-i18n="cv_title">My Professional Resume</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>🇬🇧 English CV</h3>
-<p data-i18n="cv_en_d">Professional Resume – English Version</p>
-<a class="btn" href="CV_Brahim_Chairi_EN.pdf" download>Download English CV</a>
-</div>
-
-<div class="card">
-<h3>🇫🇷 CV Français</h3>
-<p data-i18n="cv_fr_d">Curriculum Vitae – French Version</p>
-<a class="btn" href="CV_Brahim_Chairi_FR.pdf" download>Télécharger le CV</a>
-</div>
-
-</div>
-</div>
-</section>
-
-<section id="contact" class="dark contact">
-<div class="container">
-<h2 data-i18n="ct_title">Let's Connect</h2>
-<p data-i18n="ct_intro">Feel free to contact me for opportunities, collaboration and professional projects.</p>
-
-<div class="cards" style="margin-top:25px">
-
-<div class="card">
-<h3>Email</h3>
-<a href="mailto:chairibrahim.chiffres@gmail.com">chairibrahim.chiffres@gmail.com</a>
-</div>
-
-<div class="card">
-<h3>WhatsApp</h3>
-<a href="https://wa.me/213559397438" target="_blank" data-i18n="ct_wa">Send me a message</a>
-</div>
-
-<div class="card">
-<h3>LinkedIn</h3>
-<a href="https://www.linkedin.com/in/brahim-chairi-b5a79844b/" target="_blank" data-i18n="ct_li">Visit my LinkedIn Profile</a>
-</div>
-
-</div>
-</div>
-</section>
+</main>
 
 <footer>
-© 2026 Brahim Chairi | Professional Portfolio
+<div class="w foot">
+<span>© <span id="year"></span> <span data-i18n="nm">Brahim Chaïri</span></span>
+<span data-i18n="foot2">Portfolio · Algiers, Algeria</span>
+</div>
 </footer>
 
 <script>
-const T = {
-en: {
-brand:"BRAHIM CHAIRI", name:"Brahim Chairi",
-nav_about:"About", nav_exp:"Experience", nav_skills:"Skills", nav_projects:"Projects", nav_cv:"CV", nav_contact:"Contact",
-hero_tag:"ACCOUNTING & FINANCE • DATA ANALYSIS • BUSINESS INTELLIGENCE",
-hero_desc:"Accounting professional and data analyst at SNTF (DRF Algiers), working in the Accounting and Finance Department. I come from an HR and administration background and use Excel, Power BI, Power Query and Python to turn data into clear reports.",
-btn_projects:"Explore My Projects", btn_contact:"Contact Me",
-about_title:"About Me",
-about_1:"I have a scientific background: a Bachelor's degree in Fundamental Physics, followed by three of the four semesters of a Master's in Theoretical Physics at USTHB, which I did not complete. This shaped my analytical and structured way of working.",
-about_2:"I currently work in the Accounting and Finance Department of the Regional Railway Directorate of Algiers (DRF Alger), SNTF. Before that, I worked in HR and administration, in personnel management and occupational medicine records and statistics.",
-about_3:"I am also studying economics and accounting at the University of Algiers 1. My goal is to develop in accounting, financial reporting, data analysis and management control, and to contribute to international professional projects.",
-exp_title:"Professional Experience", lbl_now:"Current position", lbl_prev:"Previous position",
-exp_drf:"Regional Railway Directorate of Algiers (DRF Alger) – SNTF",
-e0_t:"Accounting & Finance Department",
-e1_t:"Personnel & Administration Department",
-e2_t:"Medical Department", e2_o:"Human Resources Directorate – SNTF",
-e3_t:"Personnel Section", e3_o:"Main Locomotive Maintenance Base – SNTF",
-skills_title:"Professional Skills",
-sk_acc:"Accounting", sk_genacc:"General Accounting – Intermediate", sk_mc:"Management Control (learning)",
-sk_data:"Data & BI", sk_excel:"Excel – Advanced", sk_stats:"Descriptive & Inferential Statistics",
-sk_hr:"HR & Administration", sk_personnel:"Personnel Administration", sk_training:"Training & Apprenticeship", sk_health:"Occupational Health Statistics", sk_docs:"HR Documents & Files",
-sk_lang:"Languages", lang_ar:"Arabic – Native", lang_fr:"French – Good", lang_en:"English – Basic",
-proj_title:"Projects & Portfolio",
-p1_t:"Management Control", p1_d:"Contribution to the development of a management-control platform related to medical activities.",
-p2_t:"HR & Medical Statistics Reporting", p2_d:"Preparation of reports and statistics on occupational medicine activity, using Excel and spreadsheet analysis.",
-p3_t:"Training Data Tracking", p3_d:"Organization and follow-up of training and apprenticeship data, with clear reporting structures.",
-proj_note:"Demo projects (Power BI dashboards and Excel models built with anonymized sample data) are coming soon.",
-cv_title:"My Professional Resume", cv_en_d:"Professional Resume – English Version", cv_fr_d:"Curriculum Vitae – French Version",
-ct_title:"Let's Connect", ct_intro:"Feel free to contact me for opportunities, collaboration and professional projects.",
-ct_wa:"Send me a message", ct_li:"Visit my LinkedIn Profile"
-},
-fr: {
-brand:"BRAHIM CHAIRI", name:"Brahim Chairi",
-nav_about:"À propos", nav_exp:"Expérience", nav_skills:"Compétences", nav_projects:"Projets", nav_cv:"CV", nav_contact:"Contact",
-hero_tag:"COMPTABILITÉ & FINANCES • ANALYSE DE DONNÉES • BUSINESS INTELLIGENCE",
-hero_desc:"Professionnel de la comptabilité et analyste de données à la SNTF (DRF Alger), au sein du Département Comptabilité et Finances. J'ai un parcours en RH et administration, et j'utilise Excel, Power BI, Power Query et Python pour transformer les données en rapports clairs.",
-btn_projects:"Voir mes projets", btn_contact:"Me contacter",
-about_title:"À propos de moi",
-about_1:"J'ai une formation scientifique : une Licence en Physique fondamentale, puis trois des quatre semestres d'un Master en Physique théorique à l'USTHB, que je n'ai pas terminé. Cette formation a façonné ma façon de travailler, analytique et structurée.",
-about_2:"Je travaille actuellement au Département Comptabilité et Finances de la Direction Régionale Ferroviaire d'Alger (DRF Alger), SNTF. Auparavant, j'ai travaillé dans les RH et l'administration, en gestion du personnel ainsi que sur les dossiers et statistiques de médecine du travail.",
-about_3:"J'étudie également les sciences économiques et la comptabilité à l'Université d'Alger 1. Mon objectif est d'évoluer en comptabilité, reporting financier, analyse de données et contrôle de gestion, et de contribuer à des projets professionnels internationaux.",
-exp_title:"Expérience professionnelle", lbl_now:"Poste actuel", lbl_prev:"Poste précédent",
-exp_drf:"Direction Régionale Ferroviaire d'Alger (DRF Alger) – SNTF",
-e0_t:"Département Comptabilité et Finances",
-e1_t:"Département du Personnel et de l'Administration",
-e2_t:"Département médical", e2_o:"Direction des Ressources Humaines – SNTF",
-e3_t:"Section du personnel", e3_o:"Base principale de maintenance des locomotives – SNTF",
-skills_title:"Compétences professionnelles",
-sk_acc:"Comptabilité", sk_genacc:"Comptabilité générale – Intermédiaire", sk_mc:"Contrôle de gestion (en apprentissage)",
-sk_data:"Données & BI", sk_excel:"Excel – Avancé", sk_stats:"Statistiques descriptives et inférentielles",
-sk_hr:"RH & Administration", sk_personnel:"Gestion administrative du personnel", sk_training:"Formation & Apprentissage", sk_health:"Statistiques de médecine du travail", sk_docs:"Documents et dossiers RH",
-sk_lang:"Langues", lang_ar:"Arabe – Langue maternelle", lang_fr:"Français – Bon", lang_en:"Anglais – Basique",
-proj_title:"Projets & Portfolio",
-p1_t:"Contrôle de gestion", p1_d:"Contribution au développement d'une plateforme de contrôle de gestion liée aux activités médicales.",
-p2_t:"Reporting RH et statistiques médicales", p2_d:"Préparation de rapports et de statistiques sur l'activité de médecine du travail, avec Excel et l'analyse de tableurs.",
-p3_t:"Suivi des données de formation", p3_d:"Organisation et suivi des données de formation et d'apprentissage, avec des structures de reporting claires.",
-proj_note:"Des projets de démonstration (tableaux de bord Power BI et modèles Excel avec des données fictives anonymisées) arrivent bientôt.",
-cv_title:"Mon CV professionnel", cv_en_d:"CV professionnel – Version anglaise", cv_fr_d:"Curriculum Vitae – Version française",
-ct_title:"Restons en contact", ct_intro:"N'hésitez pas à me contacter pour des opportunités, des collaborations et des projets professionnels.",
-ct_wa:"Envoyez-moi un message", ct_li:"Voir mon profil LinkedIn"
-},
-ar: {
-brand:"شعيري ابراهيم", name:"شعيري ابراهيم",
-nav_about:"نبذة عني", nav_exp:"الخبرة", nav_skills:"المهارات", nav_projects:"المشاريع", nav_cv:"السيرة الذاتية", nav_contact:"تواصل",
-hero_tag:"المحاسبة والمالية • تحليل البيانات • ذكاء الأعمال",
-hero_desc:"مختص في المحاسبة ومحلل بيانات في SNTF (المديرية الجهوية للنقل بالسكك الحديدية - الجزائر)، أعمل بدائرة المحاسبة والمالية. خلفيتي في الموارد البشرية والإدارة، وأستعمل Excel وPower BI وPower Query وPython لتحويل البيانات إلى تقارير واضحة.",
-btn_projects:"اكتشف مشاريعي", btn_contact:"تواصل معي",
-about_title:"نبذة عني",
-about_1:"لدي خلفية علمية: ليسانس في الفيزياء الأساسية، ثم دراسة ثلاثة سداسيات من أصل أربعة في ماستر الفيزياء النظرية بجامعة USTHB دون إتمام الدراسة. وقد صقلت هذه الخلفية أسلوبي التحليلي والمنظم في العمل.",
-about_2:"أعمل حالياً بدائرة المحاسبة والمالية بالمديرية الجهوية للنقل بالسكك الحديدية لمنطقة الجزائر (DRF Alger) التابعة لـ SNTF. وقبل ذلك عملت في الموارد البشرية والإدارة، في تسيير المستخدمين وملفات وإحصاءات طب العمل.",
-about_3:"أدرس أيضاً العلوم الاقتصادية والمحاسبة بجامعة الجزائر 1. هدفي التطور في المحاسبة والتقارير المالية وتحليل البيانات ومراقبة التسيير، والمساهمة في مشاريع مهنية دولية.",
-exp_title:"الخبرة المهنية", lbl_now:"المنصب الحالي", lbl_prev:"منصب سابق",
-exp_drf:"المديرية الجهوية للنقل بالسكك الحديدية لمنطقة الجزائر (DRF Alger) – SNTF",
-e0_t:"دائرة المحاسبة والمالية",
-e1_t:"دائرة المستخدمين والإدارة",
-e2_t:"الدائرة الطبية", e2_o:"مديرية الموارد البشرية – SNTF",
-e3_t:"قسم المستخدمين", e3_o:"القاعدة الرئيسية لصيانة القاطرات – SNTF",
-skills_title:"المهارات المهنية",
-sk_acc:"المحاسبة", sk_genacc:"المحاسبة العامة – متوسط", sk_mc:"مراقبة التسيير (قيد التعلم)",
-sk_data:"البيانات وذكاء الأعمال", sk_excel:"Excel – متقدم", sk_stats:"الإحصاء الوصفي والاستدلالي",
-sk_hr:"الموارد البشرية والإدارة", sk_personnel:"تسيير شؤون المستخدمين", sk_training:"التكوين والتمهين", sk_health:"إحصاءات طب العمل", sk_docs:"وثائق وملفات الموارد البشرية",
-sk_lang:"اللغات", lang_ar:"العربية – اللغة الأم", lang_fr:"الفرنسية – جيد", lang_en:"الإنجليزية – أساسي",
-proj_title:"المشاريع والأعمال",
-p1_t:"مراقبة التسيير", p1_d:"المساهمة في تطوير منصة لمراقبة التسيير متعلقة بالنشاطات الطبية.",
-p2_t:"تقارير الموارد البشرية والإحصاءات الطبية", p2_d:"إعداد تقارير وإحصاءات حول نشاط طب العمل باستعمال Excel وتحليل الجداول.",
-p3_t:"متابعة بيانات التكوين", p3_d:"تنظيم ومتابعة بيانات التكوين والتمهين ضمن هياكل تقارير واضحة.",
-proj_note:"مشاريع تجريبية (لوحات Power BI ونماذج Excel ببيانات وهمية مجهولة الهوية) قريباً.",
-cv_title:"سيرتي الذاتية المهنية", cv_en_d:"السيرة الذاتية – النسخة الإنجليزية", cv_fr_d:"السيرة الذاتية – النسخة الفرنسية",
-ct_title:"لنبقَ على تواصل", ct_intro:"لا تتردد في التواصل معي بخصوص فرص العمل والتعاون والمشاريع المهنية.",
-ct_wa:"أرسل لي رسالة", ct_li:"زيارة حسابي على LinkedIn"
-}
-};
+(function(){
+  var T = {
+    fr: {
+      logo:"BRAHIM", nm:"Brahim Chaïri",
+      nav_about:"À propos", nav_skills:"Compétences", nav_projects:"Projets", nav_exp:"Expérience", nav_contact:"Contact", theme:"Thème",
+      k_home:"Comptabilité · Finance · Analyse de données",
+      h1a:"Transformer les chiffres en", h1b:"informations utiles.",
+      lead:"Professionnel de la comptabilité et de l'analyse de données à la SNTF. Cinq ans d'expérience entre administration RH, reporting et, aujourd'hui, comptabilité et finances. J'allie une formation scientifique à une pratique concrète d'Excel, Power Query, Power BI et Python.",
+      btn_proj:"Voir les projets ↗",
+      hero_note:"Alger, Algérie · Ouvert aux opportunités internationales pertinentes",
+      pf_sub:"Comptabilité et Finances | Analyse de données | Gestion RH", pill_excel:"Excel avancé",
+      k_about:"Profil", ab_h:"Sens des affaires, esprit d'analyse.",
+      ab_p:"Je travaille actuellement au Département Comptabilité et Finances de la Direction Régionale Ferroviaire d'Alger, après plusieurs postes en administration du personnel, médecine du travail et formation. Je souhaite évoluer en comptabilité, finance et contrôle de gestion, en utilisant les outils de données pour améliorer la clarté et la fiabilité du reporting.",
+      c1t:"📈 Reporting piloté par les données", c1d:"Préparer, contrôler et présenter l'information opérationnelle à travers des rapports et des indicateurs structurés.",
+      c2t:"🧾 Orientation comptable", c2d:"M'appuyer sur les bases de la comptabilité et sur mes études en cours pour renforcer mon expertise en finance et en contrôle de gestion.",
+      c3t:"🔄 Approche processus", c3d:"Attaché à des flux de données fiables, des transformations reproductibles et un meilleur reporting récurrent.",
+      k_tool:"Boîte à outils", sk_h:"Compétences et outils", sk_p:"Compétences et domaines de connaissance présentés dans mon CV.",
+      s1t:"Logiciels de comptabilité et de paie", s1d:"PC Compta — intermédiaire · PC Paie — intermédiaire",
+      s2t:"Microsoft Excel — Avancé", s2d:"Formules avancées, tableaux croisés dynamiques et tableaux de bord",
+      s3t:"Power Query", s3d:"Préparation, nettoyage et transformation des données",
+      s4t:"Power BI", s4d:"Reporting, suivi des indicateurs et analyse visuelle",
+      s5t:"Python", s5d:"Traitement de données et pratique analytique",
+      s6t:"Statistiques", s6d:"Statistiques descriptives et inférentielles",
+      s7t:"RH et administration", s7d:"Dossiers du personnel, formation et statistiques de médecine du travail",
+      s8t:"Qualités professionnelles", s8d:"Rigueur, esprit d'analyse, adaptabilité et esprit d'équipe",
+      k_proj:"Réalisations", pj_h:"Travaux choisis", pj_p:"Domaines sur lesquels j'ai travaillé professionnellement. Des projets de démonstration avec des données fictives anonymisées arrivent bientôt.",
+      pj1g:"Contrôle de gestion", pj1t:"Plateforme de contrôle de gestion", pj1d:"Contribution au développement d'une plateforme de contrôle de gestion liée aux activités médicales.",
+      pj2g:"Excel · Reporting", pj2t:"Reporting RH et statistiques médicales", pj2d:"Préparation de rapports et de statistiques sur l'activité de médecine du travail, avec Excel et l'analyse de tableurs.",
+      pj3g:"Formation · Données", pj3t:"Suivi des données de formation", pj3d:"Organisation et suivi des données de formation et d'apprentissage, avec des structures de reporting claires.",
+      k_exp:"Parcours", ex_h:"Expérience professionnelle", ex_p:"Société Nationale des Transports Ferroviaires (SNTF) · Alger, Algérie · 5 ans",
+      e0t:"Département Comptabilité et Finances — DRF Alger", e0n:"Poste actuel", e0d:"Poste au sein du Département Comptabilité et Finances de la Direction Régionale Ferroviaire d'Alger.",
+      e1t:"RH et administration — Postes précédents", e1n:"Personnel et Administration · Département médical · Section du personnel, Base principale de maintenance des locomotives",
+      e1d:"Collecte, contrôle et mise à jour des données du personnel ; préparation de documents et états RH ; statistiques de médecine du travail ; suivi des plans de formation et de la taxe de formation et d'apprentissage ; utilisation d'Excel, Power Query et Power BI pour le reporting et le suivi d'indicateurs.",
+      k_edu:"Formation", ed_h:"Socle académique",
+      ed1t:"Licence en Comptabilité", ed1d:"Université d'Alger 1 (UFC) · 2026/2027 · 2e année, en cours",
+      ed2t:"Master en Physique théorique", ed2d:"USTHB · 3 semestres sur 4 étudiés · Non achevé",
+      ed3t:"Licence en Physique fondamentale", ed3d:"Université de Boumerdès · 2017",
+      ed4t:"Excel", ed4d:"SNTF · 2025",
+      ed5t:"Taxe de formation et d'apprentissage", ed5d:"SNTF · 2024",
+      ed6t:"Langues", ed6d:"Arabe : langue maternelle · Français : bon · Anglais : basique",
+      k_ct:"Contact", ct_h:"Discutons d'opportunités.", ct_p:"Échanges, collaborations et opportunités professionnelles pertinentes sont les bienvenus.",
+      lbl_email:"E-mail :", lbl_phone:"Téléphone :", lbl_wa:"WhatsApp :", wa_link:"Envoyez-moi un message", btn_email:"M'écrire ↗",
+      foot2:"Portfolio · Alger, Algérie",
+      _title:"Brahim Chaïri | Comptabilité et analyse de données",
+      _desc:"Brahim Chaïri — Comptabilité et finances, analyse de données, Excel, Power BI, Power Query et Python."
+    },
+    ar: {
+      logo:"ابراهيم", nm:"شعيري ابراهيم",
+      nav_about:"نبذة", nav_skills:"المهارات", nav_projects:"المشاريع", nav_exp:"الخبرة", nav_contact:"تواصل", theme:"المظهر",
+      k_home:"المحاسبة · المالية · تحليل البيانات",
+      h1a:"نحوّل الأرقام إلى", h1b:"معلومات مفيدة.",
+      lead:"مختص في المحاسبة وتحليل البيانات في SNTF، بخمس سنوات من الخبرة بين إدارة الموارد البشرية وإعداد التقارير، واليوم في المحاسبة والمالية. أجمع بين خلفية علمية وممارسة عملية لـ Excel وPower Query وPower BI وPython.",
+      btn_proj:"اكتشف المشاريع ↗",
+      hero_note:"الجزائر العاصمة، الجزائر · منفتح على فرص دولية مناسبة",
+      pf_sub:"المحاسبة والمالية | تحليل البيانات | تسيير الموارد البشرية", pill_excel:"Excel متقدم",
+      k_about:"نبذة", ab_h:"حس مهني وتفكير تحليلي.",
+      ab_p:"أعمل حالياً بدائرة المحاسبة والمالية بالمديرية الجهوية للنقل بالسكك الحديدية لمنطقة الجزائر، بعد مناصب سابقة في تسيير المستخدمين وطب العمل والتكوين. أطمح إلى التطور في المحاسبة والمالية ومراقبة التسيير، مع توظيف أدوات البيانات لتحسين وضوح التقارير وموثوقيتها.",
+      c1t:"📈 تقارير مبنية على البيانات", c1d:"إعداد المعلومات التشغيلية ومراجعتها وعرضها عبر تقارير ومؤشرات منظمة.",
+      c2t:"🧾 توجه محاسبي", c2d:"الاعتماد على أساسيات المحاسبة ودراستي الحالية لتعزيز خبرتي في المالية ومراقبة التسيير.",
+      c3t:"🔄 عقلية العمليات", c3d:"اهتمام بتدفقات بيانات موثوقة، وتحويلات قابلة للتكرار، وتقارير دورية أفضل.",
+      k_tool:"الأدوات", sk_h:"المهارات والأدوات", sk_p:"الكفاءات ومجالات المعرفة الواردة في سيرتي الذاتية.",
+      s1t:"برمجيات المحاسبة والأجور", s1d:"PC Compta — متوسط · PC Paie — متوسط",
+      s2t:"Microsoft Excel — متقدم", s2d:"صيغ متقدمة وجداول محورية ولوحات قيادة",
+      s3t:"Power Query", s3d:"تحضير البيانات وتنظيفها وتحويلها",
+      s4t:"Power BI", s4d:"إعداد التقارير ومتابعة المؤشرات والتحليل البصري",
+      s5t:"Python", s5d:"معالجة البيانات وممارسة التحليل",
+      s6t:"الإحصاء", s6d:"الإحصاء الوصفي والاستدلالي",
+      s7t:"الموارد البشرية والإدارة", s7d:"ملفات المستخدمين والتكوين وإحصاءات طب العمل",
+      s8t:"نقاط القوة المهنية", s8d:"الدقة والتفكير التحليلي والمرونة وروح الفريق",
+      k_proj:"الأعمال", pj_h:"أعمال مختارة", pj_p:"مجالات اشتغلت عليها مهنياً. مشاريع تجريبية ببيانات وهمية مجهولة الهوية قريباً.",
+      pj1g:"مراقبة التسيير", pj1t:"منصة مراقبة التسيير", pj1d:"المساهمة في تطوير منصة لمراقبة التسيير متعلقة بالنشاطات الطبية.",
+      pj2g:"Excel · التقارير", pj2t:"تقارير الموارد البشرية والإحصاءات الطبية", pj2d:"إعداد تقارير وإحصاءات حول نشاط طب العمل باستعمال Excel وتحليل الجداول.",
+      pj3g:"التكوين · البيانات", pj3t:"متابعة بيانات التكوين", pj3d:"تنظيم ومتابعة بيانات التكوين والتمهين ضمن هياكل تقارير واضحة.",
+      k_exp:"المسار", ex_h:"الخبرة المهنية", ex_p:"الشركة الوطنية للنقل بالسكك الحديدية (SNTF) · الجزائر العاصمة · 5 سنوات",
+      e0t:"دائرة المحاسبة والمالية — DRF Alger", e0n:"المنصب الحالي", e0d:"منصب بدائرة المحاسبة والمالية بالمديرية الجهوية للنقل بالسكك الحديدية لمنطقة الجزائر.",
+      e1t:"الموارد البشرية والإدارة — مناصب سابقة", e1n:"دائرة المستخدمين والإدارة · الدائرة الطبية · قسم المستخدمين بالقاعدة الرئيسية لصيانة القاطرات",
+      e1d:"جمع بيانات المستخدمين ومراجعتها وتحديثها؛ إعداد وثائق وتقارير الموارد البشرية؛ إحصاءات طب العمل؛ متابعة خطط التكوين والرسم على التكوين والتمهين؛ استعمال Excel وPower Query وPower BI لإعداد التقارير ومتابعة المؤشرات.",
+      k_edu:"التكوين والدراسة", ed_h:"الأساس الأكاديمي",
+      ed1t:"ليسانس في المحاسبة", ed1d:"جامعة الجزائر 1 (UFC) · 2026/2027 · السنة الثانية، قيد الدراسة",
+      ed2t:"ماستر في الفيزياء النظرية", ed2d:"USTHB · دراسة 3 سداسيات من أصل 4 · غير مكتمل",
+      ed3t:"ليسانس في الفيزياء الأساسية", ed3d:"جامعة بومرداس · 2017",
+      ed4t:"Excel", ed4d:"SNTF · 2025",
+      ed5t:"الرسم على التكوين والتمهين", ed5d:"SNTF · 2024",
+      ed6t:"اللغات", ed6d:"العربية: اللغة الأم · الفرنسية: جيد · الإنجليزية: أساسي",
+      k_ct:"تواصل", ct_h:"لنتحدث عن الفرص.", ct_p:"التواصل والتعاون وفرص العمل المناسبة محل ترحيب.",
+      lbl_email:"البريد الإلكتروني:", lbl_phone:"الهاتف:", lbl_wa:"واتساب:", wa_link:"أرسل لي رسالة", btn_email:"راسلني ↗",
+      foot2:"المعرض المهني · الجزائر العاصمة، الجزائر",
+      _title:"شعيري ابراهيم | المحاسبة وتحليل البيانات",
+      _desc:"شعيري ابراهيم — المحاسبة والمالية وتحليل البيانات وExcel وPower BI وPower Query وPython."
+    }
+  };
 
-const TITLES = {
-en:"Brahim Chairi | Portfolio",
-fr:"Brahim Chairi | Portfolio",
-ar:"شعيري ابراهيم | Portfolio"
-};
-
-function setLang(l){
-  if(!T[l]) l = "en";
-  document.documentElement.lang = l;
-  document.documentElement.dir = (l === "ar") ? "rtl" : "ltr";
+  // English = the text already written in the HTML
+  T.en = {};
   document.querySelectorAll("[data-i18n]").forEach(function(el){
-    var v = T[l][el.getAttribute("data-i18n")];
-    if(v) el.textContent = v;
+    var k = el.getAttribute("data-i18n");
+    if(!(k in T.en)) T.en[k] = el.textContent;
   });
-  document.querySelectorAll(".lang button").forEach(function(b){
-    b.classList.toggle("active", b.getAttribute("data-lang") === l);
+  T.en._title = document.title;
+  T.en._desc = document.getElementById("desc").getAttribute("content");
+
+  function setLang(l){
+    if(!T[l]) l = "en";
+    var d = document.documentElement;
+    d.lang = l;
+    d.dir = (l === "ar") ? "rtl" : "ltr";
+    document.querySelectorAll("[data-i18n]").forEach(function(el){
+      var v = T[l][el.getAttribute("data-i18n")];
+      if(v !== undefined) el.textContent = v;
+    });
+    document.querySelectorAll(".tools button[data-lang]").forEach(function(b){
+      b.classList.toggle("on", b.getAttribute("data-lang") === l);
+    });
+    document.title = T[l]._title;
+    document.getElementById("desc").setAttribute("content", T[l]._desc);
+    try{ localStorage.setItem("lang", l); }catch(e){}
+  }
+
+  document.querySelectorAll(".tools button[data-lang]").forEach(function(b){
+    b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang")); });
   });
-  document.title = TITLES[l];
-  try{ localStorage.setItem("lang", l); }catch(e){}
-}
 
-document.querySelectorAll(".lang button").forEach(function(b){
-  b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang")); });
-});
+  document.getElementById("theme").onclick = function(){
+    var r = document.documentElement;
+    r.setAttribute("data-theme", r.getAttribute("data-theme") === "light" ? "dark" : "light");
+  };
+  document.getElementById("year").textContent = new Date().getFullYear();
 
-var saved = "en";
-try{ saved = localStorage.getItem("lang") || "en"; }catch(e){}
-setLang(saved);
+  var saved = "en";
+  try{ saved = localStorage.getItem("lang") || "en"; }catch(e){}
+  setLang(saved);
+})();
 </script>
 
 </body>
